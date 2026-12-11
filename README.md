@@ -1,6 +1,4 @@
-# ski_jump_sim
-
-Projekt akademicki w C++23 symulujący indywidualny Puchar Świata mężczyzn w skokach narciarskich 2026/2027. Program rozgrywa jeden sezon albo szacuje metodą Monte Carlo szanse każdego zawodnika na zwycięstwo w klasyfikacji generalnej, podium i TOP 10.
+# Symulacja_sezonow_zawodow_CPP
 
 ## Model i punktacja
 
